@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "realsizes",
+  "version": "${version}",
+  "name": "Real Sizes",
+  "description": "Все мобы и животные получают размер как в реальной жизни (1 блок = 1 метр).",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.realsizes.RealSizesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
